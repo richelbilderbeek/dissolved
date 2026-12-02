@@ -12,3 +12,4 @@ Richèl
 Zensical
 codecov
 hackathon
+sn
